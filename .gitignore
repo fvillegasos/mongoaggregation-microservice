@@ -32,5 +32,8 @@ build/
 ### VS Code ###
 .vscode/
 
-### MONGO DB ###
+### MongoDB ###
 data
+
+### Maven ###
+.mvn
