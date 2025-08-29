@@ -2,7 +2,7 @@
 Microservice in SpringBoot with MongoDB and Docker
 
 This microservice uses hexadecimal architecture following this folder structure:
-<pre> 
+<pre>
 src/
 ├── main/
 │   ├── java/
@@ -22,24 +22,21 @@ src/
 │   │                   └── service
 │   └── resources
 └── test/
-└── java/
-└── com/
-└── fvillegasos/
-└── mongoaggregation_microservice/
-├── integration
-├── e2e
-└── unit
+    └── java/
+        └── com/
+            └── fvillegasos/
+                └── mongoaggregation_microservice/
+                    ├── integration
+                    ├── e2e
+                    └── unit
 </pre>
 
 The app is fully dockerized, so that means you will only need to run this docker commands:
-
-<code>
-    docker-compose down
-    docker-compose up --build
-</code>
-
+```
+docker-compose down
+docker-compose up --build
+```
 After that, app will be deployed on localhost:3000, you can use the healthcheck endpoint for making sure everything is correct:
-
-<code>
-    curl --location 'localhost:3000/common/healthcheck'
-</code>
+```
+curl --location 'localhost:3000/common/healthcheck'
+```
