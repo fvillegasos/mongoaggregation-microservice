@@ -1,6 +1,6 @@
 package com.fvillegasos.mongoaggregation_microservice.application.usecase;
 
-public interface HealthCheck {
+public interface HealthCheckUseCase {
 
     String execute();
 
